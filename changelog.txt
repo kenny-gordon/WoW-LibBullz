@@ -1,0 +1,5 @@
+Bullz
+
+Unreleased
+- First version of the framework, with five libraries:
+  BullzThrottle-1.0, BullzComm-1.0, BullzCodec-1.0, BullzEvents-1.0 and BullzClient-1.0.

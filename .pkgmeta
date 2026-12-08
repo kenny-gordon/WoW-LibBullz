@@ -1,0 +1,5 @@
+package-as: Bullz
+
+ignore:
+  - tests
+  - docs
