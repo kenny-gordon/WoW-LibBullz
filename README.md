@@ -32,7 +32,7 @@ With the BigWigs packager, add Bullz as an external in your `.pkgmeta`:
 ```yaml
 externals:
   Libs/Bullz:
-    url: <repository URL>
+    url: https://github.com/kenny-gordon/WoW-LibBullz.git
 ```
 
 Bullz's own `.pkgmeta` excludes `tests/` and `docs/`, so packaged copies contain only code.
